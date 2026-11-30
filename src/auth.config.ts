@@ -18,6 +18,8 @@ export const authConfig = {
   secret: process.env.AUTH_SECRET,
   callbacks: {
     authorized({ auth, request: { nextUrl } }) {
+      // Single-user mode: no login (see auth.ts).
+      if (process.env.JOBSYNC_SINGLE_USER === "true") return true;
       const isLoggedIn = !!auth?.user;
       const isOnDashboard = nextUrl.pathname.startsWith("/dashboard");
       const isApiRoute = nextUrl.pathname.startsWith("/api");
