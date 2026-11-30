@@ -323,4 +323,5 @@ Every star means a lot — thank you for your support!
 
 A fork of [Gsync/jobsync](https://github.com/Gsync/jobsync) (MIT) with one
 change: `JOBSYNC_SINGLE_USER=true` turns the login off. Every request runs
-as one local account, made on first use. Image: `ghcr.io/michaeltabet/jobsync`.
+as one local account, made on first use, so run it only where a private
+network guards it. Image: `ghcr.io/michaeltabet/jobsync`.
