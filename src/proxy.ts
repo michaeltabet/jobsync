@@ -9,5 +9,7 @@ export const config = {
     "/dashboard",
     "/dashboard/:path*",
     "/api/((?!auth|mcp|v1).*)",
+    "/signin",
+    "/signup",
   ],
 };

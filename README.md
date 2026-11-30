@@ -318,3 +318,9 @@ Connect LM Studio, oMLX, llama.cpp, vLLM or any other server that speaks the Ope
 If JobSync has been helpful in your job search, consider giving it a star on GitHub! It helps others discover the project and motivates continued development.
 
 Every star means a lot — thank you for your support!
+
+## This fork
+
+A fork of [Gsync/jobsync](https://github.com/Gsync/jobsync) (MIT) with one
+change: `JOBSYNC_SINGLE_USER=true` turns the login off. Every request runs
+as one local account, made on first use. Image: `ghcr.io/michaeltabet/jobsync`.
